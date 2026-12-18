@@ -8,11 +8,11 @@ Forwarded: not-needed
  1 file changed, 8 insertions(+), 8 deletions(-)
 
 diff --git a/docs/conf.py b/docs/conf.py
-index fc06a86..2b68d29 100644
+index d80d52f..1af98de 100644
 --- a/docs/conf.py
 +++ b/docs/conf.py
-@@ -28,14 +28,14 @@ extlinks = {
-     "pr": ("https://github.com/pallets/flask/pull/%s", "#%s"),
+@@ -29,14 +29,14 @@ extlinks = {
+     "ghsa": ("https://github.com/pallets/flask/security/advisories/GHSA-%s", "GHSA-%s"),
  }
  intersphinx_mapping = {
 -    "python": ("https://docs.python.org/3/", None),

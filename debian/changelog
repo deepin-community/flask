@@ -1,3 +1,51 @@
+flask (3.1.1-1+deb13u1) trixie; urgency=medium
+
+  * Team upload
+  * d/patches: backport upstream fix for CVE-2026-27205 (Closes: #1128620)
+
+ -- Christopher Obbard <obbardc@debian.org>  Mon, 06 Jul 2026 02:34:06 +0100
+
+flask (3.1.1-1) unstable; urgency=medium
+
+  * Team upload
+  * [69dc41c] New upstream version 3.1.1
+    Fixed CVE issue in upstream version 3.1.1:
+    CVE-2025-47278: Fix signing key selection order when key rotation is
+                    enabled via SECRET_KEY_FALLBACKS
+    (Closes: #1105794)
+  * [50f7161] Rebuild patch queue drom patch-queue branch
+    Adjusted/refreshed patch:
+    docs-Use-intersphix-with-Debian-packages.patch
+  * [e3fc0e6] d/control: Bump Standards-Version to 4.7.2
+    No further changes needed.
+  * [67c8d12] d/copyright: Update year data
+  * [c895c07] d/rules: Drop removal of non existing folder anymore
+  * [c5ee3a5] d/rules: Remove Readme.md file from module folder
+
+ -- Carsten Schoenert <c.schoenert@t-online.de>  Sat, 17 May 2025 10:15:33 +0200
+
+flask (3.1.0-2) unstable; urgency=medium
+
+  * Team upload
+  * Upload to unstable
+
+ -- Carsten Schoenert <c.schoenert@t-online.de>  Mon, 25 Nov 2024 18:56:47 +0100
+
+flask (3.1.0-1) experimental; urgency=medium
+
+  * Team upload
+  * [2914640] New upstream version 3.1.0
+  * [b9404d3] d/control: Bump versions of some build dependencies
+  * [4d8cf4f] d/control: Bump Standards-Version to 4.7.0
+    No further changes needed.
+  * [e35784b] d/control: Drop some Recommends from python3-flask
+  * [d2f9773] d/rules: Drop -D option from SPHINXOPTS
+    All these packages are already in Depends and python3-pkg-resources
+    can be dropped.
+  * [d2f9773] d/rules: Drop -D option from SPHINXOPTS
+
+ -- Carsten Schoenert <c.schoenert@t-online.de>  Fri, 22 Nov 2024 23:34:43 +0100
+
 flask (3.0.3-1) unstable; urgency=medium
 
   * Team upload
